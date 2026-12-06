@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Undangan Gebyar Milad Ke-60 MIN 2 Magetan — Untuk Alumni — Tahun 2027</title>
+<meta name="description" content="Undangan Gebyar Milad Ke-60 MIN 2 Magetan Tahun 2027 untuk alumni MIN 2 Magetan / MIN Takeran. 25–30 Januari 2027, Takeran, Magetan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --maroon-950:#38060f; --maroon-900:#52091a; --maroon-800:#6d1023; --maroon:#7f1629; --maroon-soft:#9c4356;
+  --cream:#f5ecdc; --cream-2:#eee0c9; --paper:#fffdf8; --tan:#bd9257; --tan-dark:#966f36;
+  --ink:#2c1b1d; --muted:#71605c; --line:#e6d8bf; --white:#ffffff;
+  --serif:"Cormorant Garamond", Georgia, serif; --sans:"Plus Jakarta Sans", system-ui, sans-serif; --arab:"Amiri", serif;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--maroon-950);-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden}
+a{color:inherit} button,input,select,textarea{font:inherit}
+button,[role="button"],select,summary{min-height:44px}
+::selection{background:var(--cream-2);color:var(--maroon-950)}
+img{max-width:100%}
+
+/* ===== Layout shell ===== */
+.shell{max-width:1220px;margin:0 auto;display:grid;grid-template-columns:1fr 500px;min-height:100vh;background:var(--maroon-950)}
+.side{display:none}
+@media(min-width:1024px){
+  .side{display:flex;flex-direction:column;justify-content:flex-end;position:sticky;top:0;height:100vh;padding:48px 52px;color:#fff;overflow:hidden;background:linear-gradient(180deg,rgba(56,6,15,.25) 0%,rgba(56,6,15,.62) 55%,rgba(56,6,15,.97) 100%), var(--maroon-900)}
+  .side .side-photo{position:absolute;inset:0;background:var(--maroon-900)}
+  .side .side-photo img{width:100%;height:100%;object-fit:contain;object-position:center 26%;display:block;padding:44px 40px 0}
+  .side .side-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(56,6,15,.06) 40%,rgba(56,6,15,.94) 88%)}
+  .side .side-content{position:relative;z-index:2}
+  .side .side-label{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--cream-2);font-weight:700;margin-bottom:14px}
+  .side h1{font-family:var(--serif);font-size:54px;line-height:.95;font-weight:600;margin:0 0 14px}
+  .side h1 em{font-style:italic;color:var(--cream-2)}
+  .side p{color:rgba(255,255,255,.85);line-height:1.7;font-size:15px;max-width:520px;margin:0}
+  .side .side-meta{margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25);display:flex;gap:28px;flex-wrap:wrap}
+  .side .side-meta b{display:block;font-family:var(--serif);font-size:20px;color:#fff}
+  .side .side-meta span{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.68)}
+}
+.phone{width:100%;max-width:500px;margin:0 auto;background:var(--paper);position:relative;box-shadow:0 0 0 1px rgba(189,146,87,.3), 0 24px 80px rgba(0,0,0,.45);overflow:hidden}
+@media(max-width:1023px){.shell{display:block}.phone{box-shadow:none}}
+
+/* pattern */
+.pattern-bg{background-color:var(--cream);background-image:radial-gradient(circle at 1px 1px, rgba(127,22,41,.13) 1px, transparent 0);background-size:22px 22px}
+.geo-pattern{position:absolute;inset:0;opacity:.06;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cpath d='M36 4 L44 28 L68 36 L44 44 L36 68 L28 44 L4 36 L28 28 Z' fill='none' stroke='%237f1629' stroke-width='1.2'/%3E%3Ccircle cx='36' cy='36' r='10' fill='none' stroke='%237f1629' stroke-width='1'/%3E%3C/svg%3E");background-size:72px 72px}
+.geo-pattern.light{opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cpath d='M36 4 L44 28 L68 36 L44 44 L36 68 L28 44 L4 36 L28 28 Z' fill='none' stroke='%23f5ecdc' stroke-width='1.2'/%3E%3Ccircle cx='36' cy='36' r='10' fill='none' stroke='%23f5ecdc' stroke-width='1'/%3E%3C/svg%3E")}
+
+/* ===== COVER ===== */
+#cover{position:fixed;top:0;left:50%;transform:translateX(-50%);width:min(500px,100%);height:100dvh;z-index:200;background:var(--maroon-900);color:#fff;display:flex;flex-direction:column;overflow:hidden;transition:transform .85s cubic-bezier(.7,0,.2,1), opacity .6s ease}
+@media(min-width:1024px){#cover{left:auto;right:calc((100vw - 1220px)/2);transform:none;width:500px}}
+#cover.opened{transform:translate(-50%,-102%);opacity:.98}
+@media(min-width:1024px){#cover.opened{transform:translateY(-102%)}}
+#cover .cover-frame{position:absolute;inset:14px;border:1px solid rgba(245,236,220,.4);pointer-events:none;z-index:3}
+#cover .cover-frame::after{content:"";position:absolute;inset:6px;border:1px solid rgba(245,236,220,.2)}
+.cover-inner{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;height:100%;padding:30px 28px 26px;overflow-y:auto}
+.cover-org{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--cream-2);font-weight:700;line-height:1.7}
+.cover-logo{margin-top:16px;background:#fff;border-radius:20px;padding:10px 14px;box-shadow:0 16px 36px rgba(0,0,0,.35);line-height:0}
+.cover-logo img{width:132px;height:auto;display:block}
+.cover-photo{margin-top:18px;width:min(320px,84%);background:transparent;border-radius:0;padding:0;line-height:0}
+.cover-photo img{width:100%;height:auto;display:block;border-radius:0;filter:drop-shadow(0 14px 28px rgba(0,0,0,.35))}
+.cover-kicker{margin-top:18px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--cream-2);font-weight:700}
+.cover-title{font-family:var(--serif);font-weight:600;line-height:.98;margin:8px 0 4px;font-size:46px}
+.cover-title em{font-style:italic;color:var(--cream-2)}
+.cover-school{font-size:15px;letter-spacing:.22em;text-transform:uppercase;font-weight:800}
+.cover-date{display:flex;align-items:center;gap:12px;margin:12px 0 2px;color:#fff;font-weight:600;letter-spacing:.06em;font-size:12.5px;text-transform:uppercase}
+.cover-date::before,.cover-date::after{content:"";width:34px;height:1px;background:var(--tan)}
+.cover-alumni{margin-top:8px;font-size:13px;color:rgba(255,255,255,.85);line-height:1.6;max-width:320px}
+.cover-to{margin-top:14px;width:100%;max-width:340px}
+.cover-to p{margin:0;color:rgba(255,255,255,.85);font-size:13px;line-height:1.6}
+.cover-to .guest-name{font-family:var(--serif);font-size:26px;font-weight:700;color:#fff;line-height:1.2;margin:6px 0 2px;word-break:break-word}
+.cover-to .guest-note{font-size:11px;color:rgba(255,255,255,.6)}
+.btn-open{margin-top:16px;display:inline-flex;align-items:center;gap:10px;background:var(--cream);color:var(--maroon-900);border:0;border-radius:999px;padding:0 26px;min-height:50px;font-weight:800;font-size:14px;cursor:pointer;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.btn-open:active{transform:scale(.98)}
+.btn-open svg{width:18px;height:18px}
+.cover-scroll{margin-top:12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+
+/* ===== Common ===== */
+section{position:relative;padding:52px 26px}
+.wrap{max-width:420px;margin:0 auto;position:relative}
+.label{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--maroon);font-weight:800;text-align:center}
+.label.tan{color:var(--tan-dark)}
+h2.title{font-family:var(--serif);font-size:36px;line-height:1.05;font-weight:600;text-align:center;margin:10px 0 12px;color:var(--maroon-950)}
+h2.title em{color:var(--maroon);font-style:italic}
+.lead{text-align:center;color:var(--muted);line-height:1.8;font-size:14.5px;margin:0}
+.lead.left{text-align:left}
+.rule{display:flex;align-items:center;justify-content:center;gap:10px;margin:16px auto}
+.rule::before,.rule::after{content:"";width:52px;height:1px;background:var(--tan)}
+.rule i{width:7px;height:7px;background:var(--tan);transform:rotate(45deg);display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:0 22px;min-height:48px;font-weight:700;font-size:14px;text-decoration:none;cursor:pointer;border:1px solid transparent}
+.btn-maroon{background:var(--maroon-900);color:#fff}
+.btn-outline{background:#fff;border-color:var(--line);color:var(--maroon-900)}
+.btn-cream{background:var(--cream);color:var(--maroon-900)}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+.btn-row .btn{flex:1;min-width:150px}
+figure.photo{margin:0;background:#fff;border:1px solid var(--line);border-radius:20px;padding:8px 8px 4px;line-height:0;overflow:hidden}
+figure.photo img{width:100%;height:auto;display:block;border-radius:13px}
+figure.photo figcaption{line-height:1.55;font-size:12px;color:var(--muted);text-align:center;padding:10px 8px 8px}
+
+/* Hero opened */
+.hero{padding:0;background:var(--maroon-900);color:#fff;text-align:center;overflow:hidden}
+.hero-photo{background:var(--maroon-900);padding:28px 22px 0;line-height:0;position:relative;text-align:center}
+.hero-photo img{width:min(360px,94%);height:auto;display:block;margin:0 auto}
+.hero-body{padding:26px 26px 44px;position:relative}
+.hero-logo{display:inline-block;background:#fff;border-radius:18px;padding:8px 12px;margin-top:-6px;box-shadow:0 14px 30px rgba(0,0,0,.3);position:relative;z-index:2;line-height:0}
+.hero-logo img{width:104px;height:auto;display:block}
+.hero h1{font-family:var(--serif);font-size:44px;line-height:.98;margin:16px 0 8px;font-weight:600}
+.hero h1 em{color:var(--cream-2);font-style:italic}
+.hero .school{letter-spacing:.24em;text-transform:uppercase;font-weight:800;font-size:13px;color:#fff}
+.hero .theme{color:rgba(255,255,255,.85);line-height:1.75;font-size:14px;max-width:370px;margin:14px auto 0}
+.hero .for-alumni{display:inline-block;margin-top:16px;border:1px solid rgba(245,236,220,.5);border-radius:999px;padding:7px 16px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--cream)}
+.bismillah{font-family:var(--arab);font-size:28px;line-height:1.6;color:var(--maroon-950);text-align:center}
+.salam{font-family:var(--arab);font-size:22px;text-align:center;color:var(--maroon-900);margin-top:8px}
+
+/* Countdown */
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+.cd{background:var(--maroon-950);color:#fff;border:1px solid rgba(189,146,87,.5);border-radius:14px;padding:16px 6px 12px;text-align:center}
+.cd b{font-family:var(--serif);font-size:32px;line-height:1;display:block}
+.cd span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--cream-2);font-weight:700}
+.date-pill{display:flex;align-items:center;gap:14px;justify-content:center;margin-top:20px}
+.date-pill .d b{font-family:var(--serif);font-size:44px;color:var(--maroon-900);line-height:1}
+.date-pill .side-txt{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--muted);border-top:1px solid var(--tan);border-bottom:1px solid var(--tan);padding:6px 0;min-width:78px;text-align:center}
+
+/* Cards */
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 22px;box-shadow:0 10px 30px rgba(82,9,26,.06)}
+.card + .card{margin-top:14px}
+.card h3{font-family:var(--serif);font-size:25px;margin:0 0 8px;color:var(--maroon-950);line-height:1.12}
+.card p{color:var(--muted);line-height:1.75;font-size:14px;margin:0}
+.event-card{border-top:4px solid var(--maroon)}
+.event-head{display:flex;gap:14px;align-items:center;margin-bottom:6px}
+.event-date{flex:none;display:inline-flex;flex-direction:column;align-items:center;background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:9px 15px}
+.event-date b{font-family:var(--serif);font-size:33px;line-height:1;color:var(--maroon-900)}
+.event-date span{font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--tan-dark)}
+.event-head h3{margin:0}
+.meta-list{list-style:none;padding:0;margin:14px 0 0;text-align:left}
+.meta-list li{display:flex;gap:12px;padding:10px 0;border-top:1px dashed var(--line);font-size:13.5px;line-height:1.6}
+.meta-list li:first-child{border-top:0}
+.meta-list svg{width:18px;height:18px;color:var(--maroon);flex:none;margin-top:2px}
+.meta-list b{color:var(--maroon-950)}
+
+/* Tujuan list */
+.tujuan{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px;text-align:left}
+.tujuan li{display:flex;gap:13px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 16px;font-size:14px;line-height:1.7;color:var(--ink)}
+.tujuan .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--maroon-900);color:#fff;font-family:var(--serif);font-weight:700;display:grid;place-items:center;font-size:16px;margin-top:1px}
+
+/* Timeline */
+.timeline{margin-top:8px}
+.tl{display:grid;grid-template-columns:74px 22px 1fr;gap:0 10px;position:relative;padding-bottom:22px}
+.tl:last-child{padding-bottom:0}
+.tl::before{content:"";position:absolute;left:calc(74px + 20px);top:22px;bottom:0;width:1px;background:var(--line)}
+.tl:last-child::before{display:none}
+.tl-year{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--maroon-900);text-align:right;line-height:1.2;padding-top:1px}
+.tl-dot{width:13px;height:13px;border-radius:50%;background:var(--paper);border:3px solid var(--tan);margin:5px auto 0;position:relative;z-index:1}
+.tl-body h4{margin:0 0 4px;font-size:15px;color:var(--maroon-950)}
+.tl-body p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.7}
+.sesanti{background:var(--maroon-950);color:#fff;border-radius:20px;padding:30px 26px;text-align:center;position:relative;overflow:hidden}
+.sesanti .q{font-family:var(--serif);font-style:italic;font-size:21px;line-height:1.55;color:#fff}
+.sesanti .attr{margin-top:14px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--cream-2);font-weight:800}
+.historia-duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.historia-duo figure.photo{padding:6px 6px 2px}
+.historia-duo figure.photo img{width:100%;height:auto}
+.historia-duo figcaption{padding:8px 4px 6px;font-size:11.5px}
+
+/* Galeri */
+.galeri{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.galeri figure.photo{padding:6px 6px 2px}
+.galeri figure.photo img{width:100%;height:auto}
+.galeri figcaption{padding:8px 4px 6px;font-size:11.5px}
+.galeri .wide{grid-column:1 / -1}
+
+/* Foto Jalan Sehat — foto saja, tanpa bingkai, keterangan singkat di bawah */
+figure.photo-plain{margin:22px 0 2px;text-align:center;line-height:0}
+figure.photo-plain img{width:min(330px,88%);height:auto;display:inline-block}
+figure.photo-plain figcaption{line-height:1.55;font-size:12.5px;color:var(--muted);text-align:center;padding:10px 14px 0}
+
+/* Alumni */
+.alumni-list{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px;text-align:left}
+.alumni-list li{display:flex;gap:13px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 16px;font-size:14px;line-height:1.7}
+.alumni-list svg{width:20px;height:20px;color:var(--maroon);flex:none;margin-top:2px}
+.alumni-list b{color:var(--maroon-950)}
+
+/* Panitia */
+.panitia-group{margin-top:18px}
+.panitia-group h3{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--maroon);font-weight:800;margin:0 0 4px}
+.panitia{list-style:none;margin:0;padding:0}
+.panitia li{display:flex;justify-content:space-between;gap:16px;padding:12px 2px;border-bottom:1px solid var(--line);align-items:baseline}
+.panitia li:last-child{border-bottom:0}
+.panitia .role{font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:var(--maroon-soft);white-space:nowrap}
+.panitia .name{font-weight:600;text-align:right;font-size:14px;color:var(--ink);line-height:1.45}
+@media(max-width:380px){.panitia li{flex-direction:column;gap:2px}.panitia .name{text-align:left}}
+
+/* Location */
+.map-box{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--cream)}
+.map-inner{padding:26px 22px;text-align:center;background:linear-gradient(180deg,#fff, var(--cream))}
+.map-pin{width:52px;height:52px;border-radius:50%;background:var(--maroon-900);color:#fff;display:grid;place-items:center;margin:0 auto 12px}
+.map-pin svg{width:24px;height:24px}
+.sosmed{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.sosmed span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:12.5px;font-weight:700;color:var(--maroon-900)}
+
+/* Dukungan / rekening */
+.bank-card{background:var(--maroon-950);color:#fff;border-radius:20px;padding:28px 24px;text-align:center;position:relative;overflow:hidden}
+.bank-card .bank-name{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--cream-2);font-weight:800}
+.bank-card .bank-full{font-family:var(--serif);font-size:27px;margin:8px 0 2px}
+.bank-card .acc-label{margin-top:18px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.6);font-weight:700}
+.bank-card .acc-num{font-family:var(--serif);font-size:37px;letter-spacing:.06em;line-height:1.15;margin:4px 0 2px;word-break:break-all}
+.bank-card .acc-name{font-size:14px;color:rgba(255,255,255,.88)}
+.bank-card .btn{margin-top:18px}
+.copy-ok{display:none;margin:12px 0 0;font-size:13px;font-weight:700;color:var(--cream-2)}
+.support-note{margin-top:14px;text-align:center;color:var(--muted);font-size:13px;line-height:1.75}
+
+/* Form */
+.form{display:grid;gap:12px;margin-top:18px;text-align:left}
+.field label{display:block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--maroon-900);margin-bottom:6px}
+.field label .opt{text-transform:none;letter-spacing:0;color:var(--muted);font-weight:600}
+.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px 14px;min-height:48px;color:var(--ink);outline:none}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--maroon);box-shadow:0 0 0 3px rgba(127,22,41,.13)}
+.radio-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.radio-pill{position:relative}
+.radio-pill input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
+.radio-pill span{display:flex;align-items:center;justify-content:center;min-height:46px;border:1px solid var(--line);border-radius:999px;font-size:12.5px;font-weight:700;padding:6px 8px;text-align:center;background:#fff}
+.radio-pill input:checked + span{background:var(--maroon-900);color:#fff;border-color:var(--maroon-900)}
+.radio-pill input:focus-visible + span{outline:2px solid var(--tan);outline-offset:2px}
+.wishes{margin-top:20px;display:grid;gap:10px}
+.wish{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.wish-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.wish-head b{font-size:14px;color:var(--maroon-950)}
+.wish-tags{display:flex;gap:6px;flex-wrap:wrap}
+.wish-head span{font-size:11px;font-weight:800;letter-spacing:.04em;color:var(--maroon);background:var(--cream);border:1px solid var(--line);padding:3px 8px;border-radius:999px;white-space:nowrap}
+.wish p{margin:8px 0 0;color:var(--muted);font-size:13.5px;line-height:1.7}
+.empty{border:1px dashed var(--line);border-radius:14px;padding:20px;text-align:center;color:var(--muted);font-size:13.5px;line-height:1.7;background:#fff}
+
+/* Penutup */
+.closing{background:var(--maroon-950);color:#fff;text-align:center}
+.closing .lead{color:rgba(255,255,255,.8)}
+.closing h2.title{color:#fff}.closing h2.title em{color:var(--cream-2)}
+.closing-date{margin-top:22px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--cream-2);font-weight:700}
+.signatures{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px;text-align:center}
+.signatures .role{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--cream-2);font-weight:800;line-height:1.5}
+.signatures .name{font-family:var(--serif);font-size:18.5px;font-weight:700;margin-top:30px;line-height:1.3}
+footer{padding:26px 26px 96px;text-align:center;background:var(--maroon-950);color:rgba(255,255,255,.65);border-top:1px solid rgba(255,255,255,.12)}
+footer b{color:#fff;font-family:var(--serif);font-size:18px}
+footer a{color:var(--cream-2);text-decoration:none;font-weight:700}
+
+/* Bottom nav */
+.bottom-nav{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:min(440px,calc(100% - 24px));z-index:90;background:rgba(56,6,15,.96);backdrop-filter:blur(10px);border:1px solid rgba(245,236,220,.3);border-radius:999px;padding:6px;display:none;grid-template-columns:repeat(5,1fr);box-shadow:0 16px 40px rgba(0,0,0,.35)}
+@media(min-width:1024px){.bottom-nav{left:auto;right:calc((100vw - 1220px)/2 + 30px);transform:none;width:440px}}
+.bottom-nav.show{display:grid}
+.bottom-nav a{display:flex;flex-direction:column;align-items:center;gap:2px;color:rgba(255,255,255,.72);text-decoration:none;font-size:10px;font-weight:700;padding:8px 2px;border-radius:999px;min-height:48px;justify-content:center}
+.bottom-nav a svg{width:19px;height:19px}
+.bottom-nav a:hover,.bottom-nav a.active{color:#fff;background:rgba(255,255,255,.09)}
+
+.reveal{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="locked">
+<div class="shell">
+  <!-- Desktop side panel -->
+  <aside class="side" aria-hidden="true">
+    <div class="side-photo"><img src="assets/img-ff5277095f.png" alt=""></div>
+    <div class="side-shade"></div>
+    <div class="side-content">
+      <div class="side-label">Undangan untuk Alumni &bull; Tahun 2027</div>
+      <h1>Gebyar Milad<br><em>Ke-60</em></h1>
+      <p>Pulang ke madrasah tercinta. Enam puluh tahun MIN 2 Magetan — dulu MIN Takeran — berakar dari Pondok Pesantren Sabilil Muttaqien Takeran, tempat para alumni menimba ilmu dan menyimpan kenangan.</p>
+      <div class="side-meta">
+        <div><b>25–30 Jan 2027</b><span>Rangkaian Acara</span></div>
+        <div><b>Takeran</b><span>Magetan, Jawa Timur</span></div>
+        <div><b>Sejak 1967</b><span>60 Tahun Pengabdian</span></div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="phone" id="phone">
+
+    <!-- ================= COVER ================= -->
+    <!-- Nama tamu TIDAK dipasang tetap. Isi lewat parameter URL, contoh: ?to=Nama%20Alumni&guest=2
+         Jika ?to= kosong, tampil sapaan umum untuk alumni. -->
+    <div id="cover" role="dialog" aria-label="Sampul undangan">
+      <div class="geo-pattern light"></div><div class="cover-frame"></div>
+      <div class="cover-inner">
+        <div class="cover-org">Kementerian Agama &bull; MIN 2 Magetan<br>Takeran &bull; Magetan</div>
+        <div class="cover-logo"><img src="assets/img-3d3aac3074.png" alt="Logo Milad Ke-60 MIN 2 Magetan Tahun 2027"></div>
+        <div class="cover-photo"><img src="assets/img-ff5277095f.png" alt="Ilustrasi vektor berwarna Gerbang dan Gedung Kelas MIN 2 Magetan — Madrasah Ibtidaiyah Negeri 2 Magetan"></div>
+        <div class="cover-kicker">Undangan Gebyar Milad</div>
+        <div class="cover-title">Milad <em>Ke-60</em></div>
+        <div class="cover-school">MIN 2 Magetan</div>
+        <div class="cover-date"><span>25 — 30 Januari 2027</span></div>
+        <p class="cover-alumni">Sebuah undangan pulang untuk para alumni MIN 2 Magetan / MIN Takeran — mari bersilaturahmi dan mengenang madrasah tercinta.</p>
+        <div class="cover-to">
+          <p>Kepada Yth.<br>Alumni MIN 2 Magetan / MIN Takeran</p>
+          <div class="guest-name" id="guestName">Bapak / Ibu Alumni</div>
+          <div class="guest-note" id="guestNote"></div>
+        </div>
+        <button class="btn-open" id="btnOpen" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          Buka Undangan
+        </button>
+        <div class="cover-scroll">Geser ke bawah setelah membuka</div>
+      </div>
+    </div>
+
+    <!-- ================= HERO ================= -->
+    <header class="hero" id="beranda">
+      <div class="hero-photo"><img src="assets/img-ff5277095f.png" alt="Ilustrasi vektor berwarna Gerbang dan Gedung Kelas MIN 2 Magetan — Madrasah Ibtidaiyah Negeri 2 Magetan"></div>
+      <div class="hero-body">
+        <div class="hero-logo"><img src="assets/img-3d3aac3074.png" alt="Logo Milad Ke-60 MIN 2 Magetan Tahun 2027"></div>
+        <h1>Gebyar Milad<br><em>Ke-60</em></h1>
+        <div class="school">MIN 2 Magetan</div>
+        <p class="theme">&ldquo;MIN 2 Magetan Fun Learning &amp; Islamic Living: Belajar dengan Gembira, Hidup dengan Nilai Islami.&rdquo;</p>
+        <div class="for-alumni">Untuk Alumni MIN Takeran &amp; MIN 2 Magetan</div>
+      </div>
+    </header>
+
+    <!-- Sambutan untuk Alumni -->
+    <section>
+      <div class="geo-pattern"></div>
+      <div class="wrap reveal">
+        <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+        <div class="salam">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ</div>
+        <div class="rule"><i></i></div>
+        <p class="lead">Dengan memohon rahmat dan ridha Allah SWT, kami mengundang <b style="color:var(--maroon-950)">para alumni MIN 2 Magetan / MIN Takeran</b> untuk pulang, hadir, dan memeriahkan <b style="color:var(--maroon-950)">Gebyar Milad Ke-60 MIN 2 Magetan Tahun 2027</b>.</p>
+        <p class="lead" style="margin-top:12px">Enam puluh tahun lalu madrasah ini berdiri dari rahim Pondok Pesantren Sabilil Muttaqien Takeran. Di kelas-kelasnya para alumni pernah belajar membaca, mengaji, dan bermimpi. Milad ke-60 ini adalah momen untuk kembali — bersyukur, bersilaturahmi, dan menyambung kembali tali persaudaraan dengan guru serta sahabat lama.</p>
+        <div class="date-pill" aria-label="Tanggal rangkaian acara">
+          <div class="side-txt">Januari</div>
+          <div class="d"><b>25–30</b></div>
+          <div class="side-txt">2027</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pulang ke Madrasah — Untuk Alumni -->
+    <section id="alumni" class="pattern-bg">
+      <div class="wrap reveal">
+        <div class="label tan">Untuk Alumni</div>
+        <h2 class="title">Pulang ke <em>Madrasah</em></h2>
+        <p class="lead">Madrasah tempat kita dulu menimba ilmu kini genap berusia 60 tahun. Kami menanti kehadiran para alumni MIN Takeran dan MIN 2 Magetan dari semua angkatan.</p>
+        <figure class="photo-plain">
+          <img src="assets/img-c74acf54a1.png" alt="Keramaian warga di halaman MIN 2 Magetan saat Jalan Sehat, dengan gedung madrasah hijau dan oranye di belakang kerumunan">
+          <figcaption>Suasana Jalan Sehat — halaman madrasah dipadati warga MIN 2 Magetan.</figcaption>
+        </figure>
+        <ul class="alumni-list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><b>Reuni &amp; silaturahmi</b> — bertemu kembali dengan guru, teman sekelas, dan sahabat seperjuangan lintas angkatan.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><span><b>Napak tilas</b> — menyusuri kembali gerbang, kelas, dan halaman madrasah yang kini terus berkembang.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><span><b>Mujahadah &amp; pengajian</b> — membuka rangkaian dengan mujahadah pada 25 Januari dan menutupnya dengan Pengajian dan Sholawat pada 30 Januari 2027 bersama Keluarga Besar MIN 2 Magetan.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg><span><b>Ikut mendukung</b> — alumni juga dapat berpartisipasi mendukung suksesnya Gebyar Milad melalui kanal dukungan resmi panitia di bagian Dukungan.</span></li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-maroon" href="#ucapan">Konfirmasi Kehadiran</a>
+          <a class="btn btn-outline" href="#sejarah">Kenang Sejarahnya</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Countdown -->
+    <section style="padding-top:44px;padding-bottom:44px">
+      <div class="wrap reveal">
+        <div class="label">Menghitung Hari</div>
+        <h2 class="title">Menuju Hari <em>Pertama</em></h2>
+        <p class="lead">Rangkaian Gebyar Milad dimulai Senin, 25 Januari 2027 dengan Mujahadah.</p>
+        <div class="countdown" role="timer" aria-label="Hitung mundur ke 25 Januari 2027">
+          <div class="cd"><b id="cd-d">—</b><span>Hari</span></div>
+          <div class="cd"><b id="cd-h">—</b><span>Jam</span></div>
+          <div class="cd"><b id="cd-m">—</b><span>Menit</span></div>
+          <div class="cd"><b id="cd-s">—</b><span>Detik</span></div>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-maroon" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Gebyar%20Milad%20Ke-60%20MIN%202%20Magetan&amp;dates=20270125/20270126&amp;details=Rangkaian%20Gebyar%20Milad%20Ke-60%20MIN%202%20Magetan%2C%2025-30%20Januari%202027.%20Dimulai%20dengan%20Mujahadah%20pada%2025%20Januari%202027.&amp;location=MIN%202%20Magetan%2C%20Jl.%20Raya%20Takeran-Goranggareng%2C%20Kec.%20Takeran%2C%20Kab.%20Magetan" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Simpan Tanggal
+          </a>
+          <a class="btn btn-outline" href="#acara">Lihat Agenda</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tema & Maksud Tujuan -->
+    <section class="pattern-bg">
+      <div class="wrap reveal">
+        <div class="label tan">Nama &amp; Tema Kegiatan</div>
+        <h2 class="title">Tema <em>Kegiatan</em></h2>
+        <div class="card" style="text-align:center;border-top:4px solid var(--maroon)">
+          <p style="margin:0 0 10px">Nama kegiatan: <b style="color:var(--maroon-950)">Gebyar Milad Ke-60 MIN 2 Magetan Tahun 2027</b>, dengan tema:</p>
+          <p style="font-family:var(--serif);font-size:24px;line-height:1.35;color:var(--maroon-950);font-weight:600;margin:0">&ldquo;MIN 2 Magetan Fun Learning &amp; Islamic Living: <em style="color:var(--maroon)">Belajar dengan Gembira, Hidup dengan Nilai Islami</em>&rdquo;</p>
+        </div>
+
+        <div class="label tan" style="margin-top:34px">Maksud dan Tujuan</div>
+        <h2 class="title" style="font-size:30px">Mengapa Milad Ini <em>Diadakan</em></h2>
+        <ul class="tujuan">
+          <li><span class="num">1</span><span>Sebagai bentuk rasa syukur MIN 2 Magetan kepada Allah SWT.</span></li>
+          <li><span class="num">2</span><span>Meningkatkan semangat siswa-siswi MIN 2 Magetan dalam berkreativitas.</span></li>
+          <li><span class="num">3</span><span>Mencari bibit-bibit unggul yang berpotensi dalam berbagai bidang.</span></li>
+          <li><span class="num">4</span><span>Meningkatkan kerjasama madrasah dengan masyarakat.</span></li>
+          <li><span class="num">5</span><span>Mengembangkan bakat dan kreativitas dalam berorganisasi.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Sejarah -->
+    <section id="sejarah">
+      <div class="wrap reveal">
+        <div class="label">Sejarah MIN 2 Magetan</div>
+        <h2 class="title">Berakar dari <em>Pesantren,</em><br>Tumbuh untuk Negeri</h2>
+        <p class="lead left" style="margin-bottom:14px">MIN 2 Magetan merupakan madrasah yang terletak di Ds. Takeran, Kab. Magetan dengan kharismatik sejarahnya yang tidak bisa lepas dari Pondok Pesantren Sabilil Muttaqien (PSM) Takeran, karena di sinilah cikal bakal atau embrio dari MIN 2 Magetan lahir.</p>
+        <p class="lead left" style="margin-bottom:14px">Dahulu Pesantren Sabilil Muttaqien (PSM) mendirikan sebuah lembaga pendidikan terpadu mulai dari RA sampai Aliyah, salah satunya madrasah ibtidaiyah yang pada saat itu disebut Sekolah Rakyat (SR) kemudian menjadi Sekolah Rakyat Islam (SRI).</p>
+        <p class="lead left">Pada tahun 1 Juli 1967 lembaga ini dinegerikan oleh Negara dan menjadi Madrasah Ibtidaiyah Negeri Takeran (MIN Takeran) yang kemudian pada tahun 2018 berganti nama menjadi MIN 2 Magetan seperti yang kita kenal saat ini.</p>
+
+        <div class="historia-duo">
+          <figure class="photo">
+            <img src="assets/img-bd859536ee.png" alt="Foto hitam putih Kampus Lembaga Pendidikan Pesantren Sabilil Muttaqien (PSM) Takeran tempo dulu">
+            <figcaption>Kampus PSM Takeran tempo dulu — cikal bakal MIN 2 Magetan.</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="assets/img-e768cb3566.png" alt="Foto hitam putih Presiden Soekarno (Bung Karno) melambaikan tangan di depan gedung PSM Takeran pada masa awal madrasah">
+            <figcaption>Bung Karno di PSM Takeran pada masa awal madrasah.</figcaption>
+          </figure>
+        </div>
+
+        <div class="timeline" style="margin-top:28px">
+          <div class="tl"><div class="tl-year">Awal</div><div class="tl-dot"></div><div class="tl-body"><h4>Sekolah Rakyat di PSM Takeran</h4><p>PSM Takeran mendirikan lembaga pendidikan terpadu dari RA sampai Aliyah; madrasah ibtidaiyahnya saat itu disebut Sekolah Rakyat (SR), kemudian Sekolah Rakyat Islam (SRI).</p></div></div>
+          <div class="tl"><div class="tl-year">1967</div><div class="tl-dot"></div><div class="tl-body"><h4>Dinegerikan — 1 Juli 1967</h4><p>Lembaga ini dinegerikan oleh Negara dan menjadi Madrasah Ibtidaiyah Negeri Takeran (MIN Takeran).</p></div></div>
+          <div class="tl"><div class="tl-year">2018</div><div class="tl-dot"></div><div class="tl-body"><h4>Menjadi MIN 2 Magetan</h4><p>MIN Takeran berganti nama menjadi MIN 2 Magetan seperti yang kita kenal saat ini.</p></div></div>
+          <div class="tl"><div class="tl-year">2027</div><div class="tl-dot"></div><div class="tl-body"><h4>Milad Ke-60</h4><p>Enam puluh tahun pengabdian dirayakan melalui Gebyar Milad Ke-60 pada 25–30 Januari 2027 — momen para alumni pulang ke madrasah.</p></div></div>
+        </div>
+
+        <div class="sesanti" style="margin-top:26px">
+          <div class="geo-pattern light"></div>
+          <div class="label" style="color:var(--cream-2);position:relative">Sesanti PSM</div>
+          <p class="q" style="margin:12px 0 0;position:relative">&ldquo;Suci kang ginayuh, Luhur kang kahesti, Jember, lembut, adoh, jero kang tinebo, Rumpil margane, Abot sanggane, Gedhe pangorbanane, Ananging sampurno wusanane.&rdquo;</p>
+          <div class="attr" style="position:relative">Pondok Pesantren Sabilil Muttaqien</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeri -->
+    <section class="pattern-bg">
+      <div class="wrap reveal">
+        <div class="label tan">Galeri Madrasah</div>
+        <h2 class="title">Madrasah <em>Kita Hari Ini</em></h2>
+        <p class="lead">Beginilah wajah MIN 2 Magetan sekarang — tempat para alumni dulu belajar, bermain, dan tumbuh.</p>
+        <div class="galeri">
+          <figure class="photo wide">
+            <img src="assets/img-8c5952481d.png" alt="Siswa-siswi MIN 2 Magetan berbusana oranye berfoto di depan backdrop Gebyar MIN 2 Magetan">
+            <figcaption>Siswa-siswi MIN 2 Magetan dalam kegiatan Gebyar di madrasah.</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="assets/img-b50696c698.png" alt="Anak-anak RA/TK dan siswa berbaris di halaman MIN 2 Magetan saat kegiatan bersama">
+            <figcaption>Kegiatan bersama anak-anak di halaman madrasah.</figcaption>
+          </figure>
+          <figure class="photo">
+            <img src="assets/img-92a7eb2ab9.png" alt="Siswa-siswi MIN 2 Magetan mengaji bersama di area terbuka madrasah">
+            <figcaption>Siswa mengaji bersama — Islamic Living di madrasah.</figcaption>
+          </figure>
+          <figure class="photo wide">
+            <img src="assets/img-92ab980f14.png" alt="Suasana di gerbang MIN 2 Magetan dengan balon gerbang saat kegiatan berlangsung, warga dan anak-anak berkumpul di halaman depan madrasah">
+            <figcaption>Suasana di gerbang madrasah saat kegiatan berlangsung.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agenda Pelaksanaan -->
+    <section id="acara">
+      <div class="wrap reveal">
+        <div class="label">Agenda Pelaksanaan</div>
+        <h2 class="title">Rangkaian <em>Kegiatan</em></h2>
+        <p class="lead" style="margin-bottom:22px">Seluruh rangkaian dilaksanakan pada <b style="color:var(--maroon-950)">25–30 Januari 2027</b> di lingkungan MIN 2 Magetan, sesuai agenda pelaksanaan pada proposal Gebyar Milad Ke-60.</p>
+
+        <article class="card event-card">
+          <div class="event-head"><div class="event-date"><b>25</b><span>Jan 2027</span></div><h3>MUJAHADAH</h3></div>
+          <p>Kegiatan pembuka rangkaian Gebyar Milad Ke-60 — mujahadah bersama warga madrasah sebagai wujud syukur dan doa untuk keberkahan MIN 2 Magetan. Para alumni dipersilakan hadir dan mengikuti.</p>
+          <ul class="meta-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span><b>Penanggung Jawab:</b> Bapak Maryanto</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><b>Peserta:</b> Warga MIN 2 Magetan</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span><b>Tempat:</b> MIN 2 Magetan, Takeran</span></li>
+          </ul>
+        </article>
+
+        <article class="card event-card">
+          <div class="event-head"><div class="event-date"><b>26</b><span>Jan 2027</span></div><h3>WORKSHOP GURU RA/TK</h3></div>
+          <p>Workshop untuk guru RA/TK sebagai bagian dari rangkaian Milad — memperkuat kerjasama madrasah dengan lembaga pendidikan anak usia dini di wilayah Distrik Goranggareng.</p>
+          <ul class="meta-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span><b>Penanggung Jawab:</b> Merdian Yunus A. (Koordinator), Ibu Hanatul M</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><b>Peserta:</b> Guru RA/TK se-Distrik Goranggareng</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span><b>Tempat:</b> MIN 2 Magetan, Takeran</span></li>
+          </ul>
+        </article>
+
+        <article class="card event-card">
+          <div class="event-head"><div class="event-date"><b>28</b><span>Jan 2027</span></div><h3>OLIMPIADE MATEMATIKA RA/TK</h3></div>
+          <p>Olimpiade matematika untuk siswa-siswi RA/TK — ajang mencari bibit-bibit unggul yang berpotensi dalam berbagai bidang sejak usia dini.</p>
+          <ul class="meta-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span><b>Penanggung Jawab:</b> Ibu Yekti Raharjanti (Koordinator), Ibu Nurul Mutayassiroh</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><b>Peserta:</b> Siswa-Siswi RA/TK se-Distrik Goranggareng</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span><b>Tempat:</b> MIN 2 Magetan, Takeran</span></li>
+          </ul>
+        </article>
+
+        <article class="card event-card">
+          <div class="event-head"><div class="event-date"><b>28</b><span>Jan 2027</span></div><h3>LOMBA KETANGKASAN RA/TK</h3></div>
+          <p>Lomba ketangkasan untuk siswa-siswi RA/TK — melatih keberanian, kelincahan, dan keceriaan anak dalam semangat Fun Learning.</p>
+          <ul class="meta-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span><b>Penanggung Jawab:</b> Ibu Noviana Dita (Koordinator), Bapak Prasetya Pungky</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><b>Peserta:</b> Siswa-Siswi RA/TK se-Distrik Goranggareng</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span><b>Tempat:</b> MIN 2 Magetan, Takeran</span></li>
+          </ul>
+        </article>
+
+        <article class="card event-card">
+          <div class="event-head"><div class="event-date"><b>28</b><span>Jan 2027</span></div><h3>LOMBA MEWARNAI RA/TK</h3></div>
+          <p>Lomba mewarnai untuk siswa-siswi RA/TK — mengembangkan bakat dan kreativitas anak sejak dini melalui karya warna.</p>
+          <ul class="meta-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span><b>Penanggung Jawab:</b> Ibu Prima Subekti (Koordinator), Ibu Farida Nur Muzana, Ibu Nur H.</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><b>Peserta:</b> Siswa-Siswi RA/TK se-Distrik Goranggareng</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span><b>Tempat:</b> MIN 2 Magetan, Takeran</span></li>
+          </ul>
+        </article>
+
+        <article class="card event-card">
+          <div class="event-head"><div class="event-date"><b>30</b><span>Jan 2027</span></div><h3>PENGAJIAN DAN SHOLAWAT</h3></div>
+          <p>Puncak rangkaian Gebyar Milad Ke-60 — pengajian dan sholawat bersama Keluarga Besar MIN 2 Magetan. Inilah momen utama para alumni untuk pulang, bersilaturahmi, dan mendoakan madrasah tercinta.</p>
+          <ul class="meta-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span><b>Penanggung Jawab:</b> Bpk. Nanang Fathoni A. (Koordinator), Bpk. Dian Angger, Bpk. M. Raffi</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span><b>Peserta:</b> Keluarga Besar MIN 2 Magetan — termasuk para alumni</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span><b>Tempat:</b> MIN 2 Magetan, Takeran</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Lokasi -->
+    <section id="lokasi" class="pattern-bg">
+      <div class="wrap reveal">
+        <div class="label tan">Lokasi Acara</div>
+        <h2 class="title">MIN 2 <em>Magetan</em></h2>
+        <div class="map-box">
+          <div class="map-inner">
+            <div class="map-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <p style="margin:0;font-weight:700;color:var(--maroon-950);line-height:1.6">MIN 2 Magetan</p>
+            <p style="margin:6px 0 0;color:var(--muted);font-size:14px;line-height:1.7">Jl. Raya Takeran–Goranggareng,<br>Kec. Takeran, Kab. Magetan</p>
+            <div class="btn-row">
+              <a class="btn btn-maroon" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=MIN%202%20Magetan%20Jl.%20Raya%20Takeran-Goranggareng%20Takeran%20Magetan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                Buka Google Maps
+              </a>
+              <a class="btn btn-outline" href="https://www.mintakeran.sch.id" target="_blank" rel="noopener">www.mintakeran.sch.id</a>
+            </div>
+            <div class="sosmed" aria-label="Media sosial MIN 2 Magetan">
+              <span>Facebook &amp; Instagram: MIN TAKERAN</span>
+              <span>TikTok &amp; YouTube: MIN 2 MAGETAN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panitia -->
+    <section id="panitia">
+      <div class="wrap reveal">
+        <div class="label">Susunan Panitia</div>
+        <h2 class="title">Panitia <em>Pelaksana</em></h2>
+        <p class="lead">Gebyar Milad Ke-60 MIN 2 Magetan Tahun 2027</p>
+
+        <div class="panitia-group">
+          <h3>Pengurus Inti</h3>
+          <div class="card" style="padding:8px 22px">
+            <ul class="panitia">
+              <li><span class="role">Penanggung Jawab</span><span class="name">H. Miftahul Huda, M.Pd.</span></li>
+              <li><span class="role">Ketua</span><span class="name">Rohmad Widy Kurniawan, M.MPd.</span></li>
+              <li><span class="role">Wakil Ketua</span><span class="name">Lousye Indrarasa W., S.Pd.</span></li>
+              <li><span class="role">Sekretaris I</span><span class="name">Shofia Fajrin Hardianti, M.Pd.I</span></li>
+              <li><span class="role">Sekretaris II</span><span class="name">Siti Sri Asih, S.Pd.</span></li>
+              <li><span class="role">Bendahara I</span><span class="name">Dwi Rahmawati, S.Pd.</span></li>
+              <li><span class="role">Bendahara II</span><span class="name">Farida Nur Badriyah, S.Pd.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panitia-group">
+          <h3>Humas</h3>
+          <div class="card" style="padding:8px 22px">
+            <ul class="panitia">
+              <li><span class="role">Humas</span><span class="name">Muza Safanatul, S.Pd.</span></li>
+              <li><span class="role">Humas</span><span class="name">Prima Subekti, S.Pd</span></li>
+              <li><span class="role">Humas</span><span class="name">Garin Fadila, S.Pd</span></li>
+              <li><span class="role">Humas</span><span class="name">Amanatul Saptarina F., S.Pd</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panitia-group">
+          <h3>Konsumsi</h3>
+          <div class="card" style="padding:8px 22px">
+            <ul class="panitia">
+              <li><span class="role">Koordinator</span><span class="name">Sri Purwandari, S.Pd.I</span></li>
+              <li><span class="role">Anggota</span><span class="name">Endang Kusmiati, A.Ma</span></li>
+              <li><span class="role">Anggota</span><span class="name">Siti Fitriyah, S.Pd</span></li>
+              <li><span class="role">Anggota</span><span class="name">Wiji Triyani, S.Pd</span></li>
+              <li><span class="role">Anggota</span><span class="name">Euis Aisjah, S.Pd.I</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panitia-group">
+          <h3>Perlengkapan &amp; Dekorasi</h3>
+          <div class="card" style="padding:8px 22px">
+            <ul class="panitia">
+              <li><span class="role">Koordinator</span><span class="name">Anom Supriyanto, S.Pd.I</span></li>
+              <li><span class="role">Anggota</span><span class="name">Nanang Fathoni A., S.Pd.I</span></li>
+              <li><span class="role">Anggota</span><span class="name">M. Fathan Rafi, M.H</span></li>
+              <li><span class="role">Anggota</span><span class="name">Tukimin, S.Pd.I</span></li>
+              <li><span class="role">Anggota</span><span class="name">Seluruh Guru / Karyawan</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panitia-group">
+          <h3>Pendaftaran</h3>
+          <div class="card" style="padding:8px 22px">
+            <ul class="panitia">
+              <li><span class="role">Anggota</span><span class="name">Yoga Bayu, S.Pd</span></li>
+              <li><span class="role">Anggota</span><span class="name">Pebri, S.Pd</span></li>
+              <li><span class="role">Anggota</span><span class="name">Sri Utami, S.Pd.I</span></li>
+              <li><span class="role">Anggota</span><span class="name">Verlyta Intan, S.Pd</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="panitia-group">
+          <h3>Tim Dokumentasi</h3>
+          <div class="card" style="padding:8px 22px">
+            <ul class="panitia">
+              <li><span class="role">Koordinator</span><span class="name">Prasetya Pungky C.K., S.Pd</span></li>
+              <li><span class="role">Anggota</span><span class="name">Yoga Bayu, S.Pd</span></li>
+              <li><span class="role">Anggota</span><span class="name">Dian Angger Bagus P., S.Pd</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dukungan -->
+    <section class="pattern-bg">
+      <div class="wrap reveal">
+        <div class="label tan">Dukungan Kegiatan</div>
+        <h2 class="title">Dukungan <em>Alumni &amp; Donatur</em></h2>
+        <p class="lead" style="margin-bottom:20px">Tanpa dukungan berbagai pihak, kegiatan ini tidak dapat terwujud. Alumni dan Bapak / Ibu yang berkenan mendukung Gebyar Milad Ke-60 dapat menyalurkan dukungan melalui rekening resmi panitia berikut:</p>
+        <!-- REKENING DUKUNGAN — dari proposal (hal. RAB). Dapat diubah/diperbarui oleh panitia. -->
+        <div class="bank-card">
+          <div class="geo-pattern light"></div>
+          <div style="position:relative">
+            <div class="bank-name">BSI</div>
+            <div class="bank-full">Bank Syariah Indonesia</div>
+            <div class="acc-label">Nomor Rekening</div>
+            <div class="acc-num" id="accNum">7052926208</div>
+            <div class="acc-name">a.n. Dwi Rahmawati</div>
+            <button class="btn btn-cream" type="button" id="btnCopyAcc">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Salin Nomor Rekening
+            </button>
+            <p class="copy-ok" id="copyOk">Nomor rekening tersalin. Terima kasih atas dukungannya.</p>
+          </div>
+        </div>
+        <p class="support-note">Mohon konfirmasi setelah berdonasi melalui panitia (Bendahara: Dwi Rahmawati, S.Pd.). Apabila ada perubahan nomor rekening, panitia akan memperbaruinya di halaman ini.</p>
+      </div>
+    </section>
+
+    <!-- RSVP & Ucapan -->
+    <section id="ucapan">
+      <div class="wrap reveal">
+        <div class="label">Konfirmasi &amp; Ucapan</div>
+        <h2 class="title">Konfirmasi <em>Kehadiran</em></h2>
+        <p class="lead">Khususnya untuk para alumni — mohon isi konfirmasi kehadiran dan sampaikan ucapan serta doa untuk MIN 2 Magetan di usia ke-60.</p>
+
+        <form class="form" id="rsvpForm">
+          <div class="field">
+            <label for="f-nama">Nama</label>
+            <input id="f-nama" name="nama" type="text" placeholder="Nama Bapak / Ibu" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-angkatan">Angkatan <span class="opt">(opsional — untuk alumni)</span></label>
+            <input id="f-angkatan" name="angkatan" type="text" placeholder="Contoh: Alumni 1998 / Lulus 2010">
+          </div>
+          <div class="field">
+            <label>Konfirmasi Kehadiran</label>
+            <div class="radio-row" role="radiogroup" aria-label="Konfirmasi kehadiran">
+              <label class="radio-pill"><input type="radio" name="hadir" value="Hadir" checked><span>Hadir</span></label>
+              <label class="radio-pill"><input type="radio" name="hadir" value="Insya Allah"><span>Insya Allah</span></label>
+              <label class="radio-pill"><input type="radio" name="hadir" value="Berhalangan"><span>Berhalangan</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-jumlah">Jumlah Tamu</label>
+            <select id="f-jumlah" name="jumlah">
+              <option value="1">1 orang</option>
+              <option value="2">2 orang</option>
+              <option value="3">3 orang</option>
+              <option value="4">4 orang</option>
+              <option value="5">5 orang</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-ucapan">Ucapan &amp; Doa</label>
+            <textarea id="f-ucapan" name="ucapan" placeholder="Tulis ucapan, kenangan, dan doa terbaik untuk MIN 2 Magetan…" required></textarea>
+          </div>
+          <button class="btn btn-maroon" type="submit" style="width:100%">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            Kirim Ucapan
+          </button>
+          <p id="formOk" style="display:none;margin:0;text-align:center;color:var(--maroon);font-weight:700;font-size:13px">Terima kasih — ucapan Anda telah tampil di bawah ini.</p>
+        </form>
+
+        <div class="wishes" id="wishList">
+          <div class="empty" id="wishEmpty">Belum ada ucapan yang masuk.<br>Jadilah yang pertama menyampaikan doa untuk MIN 2 Magetan.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Penutup -->
+    <section class="closing">
+      <div class="wrap reveal">
+        <div class="label" style="color:var(--cream-2)">Penutup</div>
+        <h2 class="title">Terima <em>Kasih</em></h2>
+        <p class="lead">Proposal kegiatan ini merupakan ketentuan sebagai acuan dasar dan pedoman pelaksanaan kegiatan, untuk bahan dipertimbangkan dalam menjalin kerjasama serta promosi dengan pihak-pihak yang siap mendukung suksesnya kegiatan ini.</p>
+        <p class="lead" style="margin-top:12px">Kiranya dapat kami pahami bahwa tanpa dukungan dari berbagai pihak, kegiatan di atas tidak dapat terwujud. Untuk itu pada kesempatan ini kami menyampaikan terima kasih dan penghargaan yang setinggi-tingginya kepada semua pihak yang telah dan akan berpartisipasi demi menyukseskan kegiatan ini.</p>
+        <p class="lead" style="margin-top:12px">Akhirnya, semoga kegiatan Milad MIN 2 Magetan ke-60 ini dapat terselenggara dengan lancar dan bermanfaat bagi kita semua.</p>
+        <div class="salam" style="color:#fff;margin-top:20px">وَالسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ</div>
+        <div class="closing-date">Takeran, 2 Desember 2026</div>
+        <div class="signatures">
+          <div><div class="role">Mengetahui,<br>Plt. Kepala Madrasah</div><div class="name">H. Miftahul Huda, M.Pd.I</div></div>
+          <div><div class="role">Ketua Panitia</div><div class="name">Rohmad Widy Kurniawan, M.MPd</div></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <b>MIN 2 Magetan</b><br>
+      Jl. Raya Takeran–Goranggareng, Kec. Takeran, Kab. Magetan<br>
+      <a href="https://www.mintakeran.sch.id" target="_blank" rel="noopener">www.mintakeran.sch.id</a> &bull; MIN TAKERAN / MIN 2 MAGETAN
+      <div style="margin-top:10px;font-size:12px">Gebyar Milad Ke-60 &bull; Tahun 2027</div>
+    </footer>
+  </div>
+</div>
+
+<!-- Bottom navigation (muncul setelah undangan dibuka) -->
+<nav class="bottom-nav" id="bottomNav" aria-label="Navigasi undangan">
+  <a href="#beranda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Beranda</a>
+  <a href="#alumni"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>Alumni</a>
+  <a href="#acara"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Acara</a>
+  <a href="#lokasi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Lokasi</a>
+  <a href="#ucapan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Ucapan</a>
+</nav>
+
+<script>
+(function(){
+  // --- Nama tamu dari parameter ?to= — Contoh: ?to=Nama%20Alumni&guest=2 ---
+  var params = new URLSearchParams(window.location.search);
+  var guest = (params.get('to') || '').trim();
+  var guestCount = parseInt(params.get('guest') || '', 10);
+  var guestNameEl = document.getElementById('guestName');
+  var guestNoteEl = document.getElementById('guestNote');
+  var nameInput = document.getElementById('f-nama');
+  var jumlahSel = document.getElementById('f-jumlah');
+  if (guest) {
+    guestNameEl.textContent = guest;
+    if (nameInput) nameInput.value = guest;
+  }
+  if (!isNaN(guestCount) && guestCount > 0) {
+    guestNoteEl.textContent = 'Undangan untuk ' + guestCount + ' orang';
+    if (jumlahSel && guestCount >= 1 && guestCount <= 5) jumlahSel.value = String(guestCount);
+  }
+
+  // --- Buka Undangan ---
+  var cover = document.getElementById('cover');
+  var nav = document.getElementById('bottomNav');
+  document.getElementById('btnOpen').addEventListener('click', function(){
+    cover.classList.add('opened');
+    document.body.classList.remove('locked');
+    nav.classList.add('show');
+    setTimeout(function(){ cover.style.display = 'none'; }, 900);
+    window.scrollTo({top:0});
+  });
+
+  // --- Countdown ke 25 Januari 2027 (WIB) ---
+  var target = new Date('2027-01-25T00:00:00+07:00').getTime();
+  var dEl=document.getElementById('cd-d'), hEl=document.getElementById('cd-h'),
+      mEl=document.getElementById('cd-m'), sEl=document.getElementById('cd-s');
+  function pad(n){ return String(n).padStart(2,'0'); }
+  function tick(){
+    var diff = target - Date.now();
+    if (diff <= 0) { dEl.textContent='0'; hEl.textContent='00'; mEl.textContent='00'; sEl.textContent='00'; return; }
+    var d = Math.floor(diff/86400000);
+    var h = Math.floor(diff%86400000/3600000);
+    var m = Math.floor(diff%3600000/60000);
+    var s = Math.floor(diff%60000/1000);
+    dEl.textContent = d; hEl.textContent = pad(h); mEl.textContent = pad(m); sEl.textContent = pad(s);
+  }
+  tick(); setInterval(tick, 1000);
+
+  // --- Salin nomor rekening ---
+  var btnCopy = document.getElementById('btnCopyAcc');
+  var copyOk = document.getElementById('copyOk');
+  if (btnCopy) btnCopy.addEventListener('click', function(){
+    var num = document.getElementById('accNum').textContent.trim();
+    function done(){ copyOk.style.display='block'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(num).then(done, function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta=document.createElement('textarea'); ta.value=num; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // --- RSVP & Ucapan (tampil langsung di halaman ini) ---
+  var form = document.getElementById('rsvpForm');
+  var list = document.getElementById('wishList');
+  var empty = document.getElementById('wishEmpty');
+  var ok = document.getElementById('formOk');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var nama = nameInput.value.trim();
+    var angkatan = document.getElementById('f-angkatan').value.trim();
+    var ucapan = document.getElementById('f-ucapan').value.trim();
+    var hadir = form.querySelector('input[name="hadir"]:checked');
+    if(!nama || !ucapan) return;
+    if(empty) empty.style.display='none';
+    var card = document.createElement('div');
+    card.className = 'wish';
+    var tags = '<span>' + (hadir ? hadir.value : 'Hadir') + '</span>' + (angkatan ? '<span></span>' : '');
+    card.innerHTML = '<div class="wish-head"><b></b><div class="wish-tags">' + tags + '</div></div><p></p>';
+    card.querySelector('b').textContent = nama;
+    if (angkatan) card.querySelectorAll('.wish-tags span')[1].textContent = angkatan;
+    card.querySelector('p').textContent = ucapan;
+    list.prepend(card);
+    ok.style.display='block';
+    document.getElementById('f-ucapan').value='';
+    card.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+})();
+</script>
+</body>
+</html>
